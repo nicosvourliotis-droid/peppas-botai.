@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peppas BOTAI 🐷</title>
+<style>
+body {
+  margin: 0;
+  background: #171326;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+header {
+  background: #ff78b7;
+  color: #271323;
+  padding: 22px;
+  font-size: 25px;
+  font-weight: bold;
+}
+main { padding: 30px 15px; }
+.pig { font-size: 75px; }
+h1 { color: #ff91c4; }
+.chat {
+  max-width: 550px;
+  margin: auto;
+  background: #28233d;
+  border-radius: 18px;
+  padding: 18px;
+}
+#answer {
+  min-height: 100px;
+  text-align: left;
+  white-space: pre-wrap;
+}
+input {
+  width: 65%;
+  padding: 13px;
+  border-radius: 10px;
+  border: none;
+}
+button {
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  background: #ff78b7;
+  font-weight: bold;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<header>🐷 Peppas BOTAI</header>
+<main>
+<div class="pig">🐷</div>
+<h1>Γεια σου! Είμαι το Peppas BOTAI</h1>
+<p>Ο προσωπικός σου AI βοηθός!</p>
+<div class="chat">
+<div id="answer">Γράψε μου κάτι για να ξεκινήσουμε!</div>
+<input id="question" placeholder="Γράψε εδώ...">
+<button onclick="ask()">Send</button>
+</div>
+</main>
+<script>
+function ask() {
+ const q = document.getElementById("question").value.trim();
+ if (!q) return;
+ document.getElementById("answer").textContent =
+ "Έλαβα το μήνυμά σου: " + q +
+ "\nΤο AI δεν έχει συνδεθεί ακόμη.";
+}
+</script>
+</body>
+</html>
